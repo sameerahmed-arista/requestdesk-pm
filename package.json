@@ -1,0 +1,30 @@
+{
+  "name": "request-desk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI request tracker and client portfolio for a web agency. Captures change requests from Slack, Gmail, Google Chat and WhatsApp.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:migrate": "node scripts/migrate.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "google-auth-library": "^11.4.1",
+    "next": "^16.5.3",
+    "next-auth": "^5.0.0-beta.32",
+    "postgres": "^4.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}
